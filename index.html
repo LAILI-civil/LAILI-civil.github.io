@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Li Lai – Infrastructure Maintenance & AI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #c9d1d9;
+      --link: #58a6ff;
+      --link-hover: #79c0ff;
+      --accent: #1f6feb;
+      --muted: #8b949e;
+    }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; margin: 0; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .page { max-width: 860px; margin: 20px auto 40px; padding: 0 16px; }
+    h1,h2,h3 { font-weight: 600; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { color: var(--link-hover); text-decoration: underline; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 16px 20px; margin-top: 12px; }
+    .meta { color: var(--muted); font-size: 0.9rem; }
+    .tag { display: inline-block; font-size: 0.8rem; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); margin-right: 6px; margin-bottom: 4px; }
+    .grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 12px; }
+    @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+    .footer { font-size: 0.85rem; color: var(--muted); margin-top: 2rem; text-align: center; }
+  </style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>Li Lai</h1>
+    <div>
+      PhD graduate, The Hong Kong Polytechnic University<br/>
+      Focus: Infrastructure Maintenance × Deep Reinforcement Learning
+    </div>
+    <div class="meta" style="margin-top:6px;">
+      Email:
+      <a href="mailto:civil-li.lai@connect.polyu.hk">civil-li.lai@connect.polyu.hk</a>
+      · ORCID:
+      <a href="https://orcid.org/0009-0007-2674-4517" target="_blank">0009-0007-2674-4517</a>
+      · GitHub:
+      <a href="https://github.com/LAILI-civil" target="_blank">@LAILI-civil</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <p>
+      My research is dedicated to transforming infrastructure maintenance through Artificial Intelligence.
+      I develop and train intelligent decision-making agents using Deep Reinforcement Learning (DRL) to optimize inspection and maintenance planning over an asset’s life-cycle.
+    </p>
+    <p>Current research themes:</p>
+    <ul>
+      <li>Complex action spaces in maintenance decision-making and how to simplify/structure them for DRL.</li>
+      <li>Component-level management of complex systems (e.g., bridges with many heterogeneous components).</li>
+      <li>Markov/POMDP formulations for deterioration–intervention modeling under uncertainty.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Selected Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>VDInM – Versatile Decision-making for Infrastructure Life-cycle Management</h3>
+        <p class="meta">Keywords: POMDP · A3C · PyQt GUI · Risk & Cost Trade-offs</p>
+        <p>
+          An intelligent decision-making software for infrastructure inspection and maintenance.
+          It constructs component maintenance problems as POMDPs, trains an A3C-based agent, and provides a GUI to
+          fit Markov deterioration, select components, and generate optimized maintenance schemes with prognostic visualizations (e.g., 20-year horizon deterioration trajectories).
+        </p>
+        <p><a href="https://github.com/LAILI-civil/VDInM" target="_blank">Repository</a></p>
+      </div>
+
+      <div class="card">
+        <h3>Intelligent Bridge Management System (DRL + Imitation Learning)</h3>
+        <p class="meta">Keywords: A2C · PPO · SAC · Imitation Learning · Action-space Ranking</p>
+        <p>
+          An AI-assisted bridge inspection & maintenance planning framework that combines DRL with expert demonstrations.
+          It uses hybrid MDPs to accommodate heterogeneous components and introduces an action-space ranking technique to
+          reduce complexity from exponential to linear in the number of components, while keeping structural risk under control.
+        </p>
+        <p><a href="https://github.com/LAILI-civil/intelligent-Bridge-management-system" target="_blank">Repository</a></p>
+      </div>
+
+      <div class="card">
+        <h3>Actor-Critic for Welded-detail Management</h3>
+        <p class="meta">Keywords: Actor-Critic · Infrastructure Components</p>
+        <p>
+          A focused implementation of Actor–Critic algorithms for infrastructure management problems,
+          targeting detailed component-level decisions such as welded details.
+        </p>
+        <p><a href="https://github.com/LAILI-civil/Actor-Critic-welded-detail" target="_blank">Repository</a></p>
+      </div>
+
+      <div class="card">
+        <h3>Other Projects & Demos</h3>
+        <p>
+          <a href="https://github.com/LAILI-civil/Actor-Critic-Demo" target="_blank">Actor-Critic-Demo</a>,
+          <a href="https://github.com/LAILI-civil/pipeline_BL" target="_blank">pipeline_BL</a>,
+          <a href="https://github.com/LAILI-civil/Substation_Grounding_grid_sys" target="_blank">Substation Grounding Grid Digital Twin System</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Research Interests (high-level)</h2>
+    <div>
+      <span class="tag">Infrastructure Maintenance</span>
+      <span class="tag">Deep Reinforcement Learning</span>
+      <span class="tag">Complex Action Spaces</span>
+      <span class="tag">Component-level Management</span>
+      <span class="tag">MDP / POMDP</span>
+      <span class="tag">Imitation Learning</span>
+      <span class="tag">Risk & Cost Optimization</span>
+      <span class="tag">Life-cycle Management</span>
+      <span class="tag">Digital Twins</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact & Links</h2>
+    <ul>
+      <li>Email: <a href="mailto:civil-li.lai@connect.polyu.hk">civil-li.lai@connect.polyu.hk</a></li>
+      <li>ORCID: <a href="https://orcid.org/0009-0007-2674-4517" target="_blank">0009-0007-2674-4517</a></li>
+      <li>GitHub: <a href="https://github.com/LAILI-civil" target="_blank">@LAILI-civil</a></li>
+    </ul>
+  </section>
+
+  <footer class="footer">
+    Last updated: 2026-04-20 · Hosted on <a href="https://pages.github.com" target="_blank">GitHub Pages</a>
+  </footer>
+</div>
+</body>
+</html>
